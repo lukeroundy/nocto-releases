@@ -1,8 +1,8 @@
 {
-  "version": "0.9.3",
-  "url": "https://github.com/lukeroundy/nocto-releases/releases/download/v0.9.3/Nocto-Setup-0.9.3.exe",
-  "sha256": "8a99a9332269ba50f50418e66e64ad98bce62632d0b5cd39e0342941af847da2",
-  "notes": "Nocto 0.9.3\n- Capture cards: the card's own audio device is now matched reliably and picked automatically when you tick Capture audio\n- A warning shows when no audio device is chosen for a capture card, or the chosen one is unplugged\n- Windows: more detailed audio capture logging to help track down devices that record no sound",
+  "version": "0.9.4",
+  "url": "https://github.com/lukeroundy/nocto-releases/releases/download/v0.9.4/Nocto-Setup-0.9.4.exe",
+  "sha256": "9444fa339d4a785de374d4dc6db2f57abd388de02c94c3dca357859e4a31cf8a",
+  "notes": "Nocto 0.9.4\n- Capture cards: audio now starts together with the card's video, and Nocto reopens it by itself if it stays silent while the video is coming in\n- Windows: audio from devices with unusual timestamps (some capture cards) is no longer dropped\n- Monitor (hear it) for Audio Input and capture card audio, so you can listen on your headset\n- A warning shows when two sources use the same audio device\n- Linux: clearer logging when Nocto ends up on software graphics, and better diagnostics after in-app updates",
   "min_version": "0.0.0",
   "platforms": {
     "windows-x64": {
@@ -10,12 +10,12 @@
       "arch": "x64",
       "os": "windows",
       "status": "available",
-      "url": "https://github.com/lukeroundy/nocto-releases/releases/download/v0.9.3/Nocto-Setup-0.9.3.exe",
-      "sha256": "8a99a9332269ba50f50418e66e64ad98bce62632d0b5cd39e0342941af847da2",
+      "url": "https://github.com/lukeroundy/nocto-releases/releases/download/v0.9.4/Nocto-Setup-0.9.4.exe",
+      "sha256": "9444fa339d4a785de374d4dc6db2f57abd388de02c94c3dca357859e4a31cf8a",
       "requirements": "Windows 10/11 x64",
-      "version": "0.9.3",
-      "notes": "Nocto 0.9.3\n- Capture cards: the card's own audio device is now matched reliably and picked automatically when you tick Capture audio\n- A warning shows when no audio device is chosen for a capture card, or the chosen one is unplugged\n- Windows: more detailed audio capture logging to help track down devices that record no sound",
-      "size": 112789444
+      "version": "0.9.4",
+      "notes": "Nocto 0.9.4\n- Capture cards: audio now starts together with the card's video, and Nocto reopens it by itself if it stays silent while the video is coming in\n- Windows: audio from devices with unusual timestamps (some capture cards) is no longer dropped\n- Monitor (hear it) for Audio Input and capture card audio, so you can listen on your headset\n- A warning shows when two sources use the same audio device\n- Linux: clearer logging when Nocto ends up on software graphics, and better diagnostics after in-app updates",
+      "size": 112794895
     },
     "windows-arm64": {
       "label": "Windows",
@@ -23,11 +23,11 @@
       "os": "windows",
       "status": "available",
       "requirements": "Windows 11 on ARM (Snapdragon)",
-      "url": "https://github.com/lukeroundy/nocto-releases/releases/download/v0.9.3/Nocto-Setup-0.9.3-arm64.exe",
-      "sha256": "4396cc3d58f8871c2dc42bedbc1cf818c5e869ad8397e6a64b012be957363a26",
-      "version": "0.9.3",
-      "notes": "Nocto 0.9.3\n- Capture cards: the card's own audio device is now matched reliably and picked automatically when you tick Capture audio\n- A warning shows when no audio device is chosen for a capture card, or the chosen one is unplugged\n- Windows: more detailed audio capture logging to help track down devices that record no sound",
-      "size": 109535100
+      "url": "https://github.com/lukeroundy/nocto-releases/releases/download/v0.9.4/Nocto-Setup-0.9.4-arm64.exe",
+      "sha256": "400c9f1c6a9e7287cf7b7bdde89ce5cae94d9649d0d8922b534c73f0ecdf80eb",
+      "version": "0.9.4",
+      "notes": "Nocto 0.9.4\n- Capture cards: audio now starts together with the card's video, and Nocto reopens it by itself if it stays silent while the video is coming in\n- Windows: audio from devices with unusual timestamps (some capture cards) is no longer dropped\n- Monitor (hear it) for Audio Input and capture card audio, so you can listen on your headset\n- A warning shows when two sources use the same audio device\n- Linux: clearer logging when Nocto ends up on software graphics, and better diagnostics after in-app updates",
+      "size": 109534233
     },
     "macos-arm64": {
       "label": "macOS",
@@ -40,13 +40,13 @@
       "arch": "x86_64",
       "os": "linux",
       "status": "available",
-      "url": "https://github.com/lukeroundy/nocto-releases/releases/download/v0.9.3/Nocto-0.9.3-x86_64.AppImage",
-      "sha256": "7ff908b8a11b0a55d94a5f019925614fd19cbfd1271e652547a31c537602ea19",
-      "size": 122927608,
+      "url": "https://github.com/lukeroundy/nocto-releases/releases/download/v0.9.4/Nocto-0.9.4-x86_64.AppImage",
+      "sha256": "3516151eb883be767066f145620d0b66fe24e15b883fe5129b6c7387cce93bb8",
+      "size": 126802424,
       "requirements": "Linux x86_64 (Wayland or X11, PipeWire, Mesa 24+ or NVIDIA driver)",
-      "install": "<p><b>Install:</b> download the AppImage, then run <code>chmod +x Nocto-0.9.3-x86_64.AppImage</code> and start it with <code>./Nocto-0.9.3-x86_64.AppImage</code>.</p><p><b>Needs:</b> a Wayland or X11 desktop with PipeWire and xdg-desktop-portal, and your distribution's GPU drivers (Mesa 24+ for Intel/AMD, or the NVIDIA proprietary driver). Recommended: GStreamer plugins-base and plugins-good for browser source audio; the v4l2loopback camera driver for the virtual camera in Discord/Zoom (Nocto offers a one-click setup with your desktop's password dialog, no terminal needed). Updates install from inside Nocto (checksum verified, with automatic rollback); if you are on 0.7.2 or older, download this one manually once.</p>",
-      "version": "0.9.3",
-      "notes": "Nocto 0.9.3\n- Capture cards: the card's own audio device is now matched reliably and picked automatically when you tick Capture audio\n- A warning shows when no audio device is chosen for a capture card, or the chosen one is unplugged\n- Windows: more detailed audio capture logging to help track down devices that record no sound"
+      "install": "<p><b>Install:</b> download the AppImage, then run <code>chmod +x Nocto-0.9.4-x86_64.AppImage</code> and start it with <code>./Nocto-0.9.4-x86_64.AppImage</code>.</p><p><b>Needs:</b> a Wayland or X11 desktop with PipeWire and xdg-desktop-portal, and your distribution's GPU drivers (Mesa 24+ for Intel/AMD, or the NVIDIA proprietary driver). Recommended: GStreamer plugins-base and plugins-good for browser source audio; the v4l2loopback camera driver for the virtual camera in Discord/Zoom (Nocto offers a one-click setup with your desktop's password dialog, no terminal needed). Updates install from inside Nocto (checksum verified, with automatic rollback); if you are on 0.7.2 or older, download this one manually once.</p>",
+      "version": "0.9.4",
+      "notes": "Nocto 0.9.4\n- Capture cards: audio now starts together with the card's video, and Nocto reopens it by itself if it stays silent while the video is coming in\n- Windows: audio from devices with unusual timestamps (some capture cards) is no longer dropped\n- Monitor (hear it) for Audio Input and capture card audio, so you can listen on your headset\n- A warning shows when two sources use the same audio device\n- Linux: clearer logging when Nocto ends up on software graphics, and better diagnostics after in-app updates"
     },
     "linux-arm64": {
       "label": "Linux",
@@ -62,5 +62,5 @@
       "notes": "Nocto 0.9.3\n- Capture cards: the card's own audio device is now matched reliably and picked automatically when you tick Capture audio\n- A warning shows when no audio device is chosen for a capture card, or the chosen one is unplugged\n- Windows: more detailed audio capture logging to help track down devices that record no sound"
     }
   },
-  "size": 112789444
+  "size": 112794895
 }
