@@ -41,7 +41,7 @@
       "os": "linux",
       "status": "available",
       "url": "https://github.com/lukeroundy/nocto-releases/releases/download/v0.9.4/Nocto-0.9.4-x86_64.AppImage",
-      "sha256": "3516151eb883be767066f145620d0b66fe24e15b883fe5129b6c7387cce93bb8",
+      "sha256": "5599b1392909f9ffdeb93834fc55b7537119e5f317619787ca35bc81ff7e4f84",
       "size": 126802424,
       "requirements": "Linux x86_64 (Wayland or X11, PipeWire, Mesa 24+ or NVIDIA driver)",
       "install": "<p><b>Install:</b> download the AppImage, then run <code>chmod +x Nocto-0.9.4-x86_64.AppImage</code> and start it with <code>./Nocto-0.9.4-x86_64.AppImage</code>.</p><p><b>Needs:</b> a Wayland or X11 desktop with PipeWire and xdg-desktop-portal, and your distribution's GPU drivers (Mesa 24+ for Intel/AMD, or the NVIDIA proprietary driver). Recommended: GStreamer plugins-base and plugins-good for browser source audio; the v4l2loopback camera driver for the virtual camera in Discord/Zoom (Nocto offers a one-click setup with your desktop's password dialog, no terminal needed). Updates install from inside Nocto (checksum verified, with automatic rollback); if you are on 0.7.2 or older, download this one manually once.</p>",
@@ -53,13 +53,13 @@
       "arch": "aarch64",
       "os": "linux",
       "status": "available",
-      "url": "https://github.com/lukeroundy/nocto-releases/releases/download/v0.9.3/Nocto-0.9.3-aarch64.AppImage",
-      "sha256": "53d25d588bfca87d81b5c30f667c0e1dd65437da616b97e33f41c5720f4d8597",
-      "size": 102631944,
+      "url": "https://github.com/lukeroundy/nocto-releases/releases/download/v0.9.4/Nocto-0.9.4-aarch64.AppImage",
+      "sha256": "4ec2af20b525d48551fdf83956ba4935b56fba125059fc6654e25cde14a622ed",
+      "size": 109263368,
       "requirements": "Linux ARM64/aarch64 (Wayland, PipeWire, Mesa 24+)",
-      "install": "<p><b>Install:</b> download the AppImage, then run <code>chmod +x Nocto-0.9.3-aarch64.AppImage</code> and start it with <code>./Nocto-0.9.3-aarch64.AppImage</code>.</p><p><b>Needs:</b> a Wayland or X11 desktop with PipeWire and xdg-desktop-portal, and your distribution's GPU drivers (Mesa 24+ for Intel/AMD, or the NVIDIA proprietary driver). Recommended: GStreamer plugins-base and plugins-good for browser source audio; the v4l2loopback camera driver for the virtual camera in Discord/Zoom (Nocto offers a one-click setup with your desktop's password dialog, no terminal needed). Updates install from inside Nocto (checksum verified, with automatic rollback); if you are on 0.7.2 or older, download this one manually once.</p>",
-      "version": "0.9.3",
-      "notes": "Nocto 0.9.3\n- Capture cards: the card's own audio device is now matched reliably and picked automatically when you tick Capture audio\n- A warning shows when no audio device is chosen for a capture card, or the chosen one is unplugged\n- Windows: more detailed audio capture logging to help track down devices that record no sound"
+      "install": "<p><b>Install:</b> download the AppImage, then run <code>chmod +x Nocto-0.9.4-aarch64.AppImage</code> and start it with <code>./Nocto-0.9.4-aarch64.AppImage</code>.</p><p><b>Needs:</b> a Wayland or X11 desktop with PipeWire and xdg-desktop-portal, and your distribution's GPU drivers (Mesa 24+ for Intel/AMD, or the NVIDIA proprietary driver). Recommended: GStreamer plugins-base and plugins-good for browser source audio; the v4l2loopback camera driver for the virtual camera in Discord/Zoom (Nocto offers a one-click setup with your desktop's password dialog, no terminal needed). Updates install from inside Nocto (checksum verified, with automatic rollback); if you are on 0.7.2 or older, download this one manually once.</p>",
+      "version": "0.9.4",
+      "notes": "Nocto 0.9.4\n- Capture cards: audio now starts together with the card's video, and Nocto reopens it by itself if it stays silent while the video is coming in\n- Windows: audio from devices with unusual timestamps (some capture cards) is no longer dropped\n- Monitor (hear it) for Audio Input and capture card audio, so you can listen on your headset\n- A warning shows when two sources use the same audio device\n- Linux: clearer logging when Nocto ends up on software graphics, and better diagnostics after in-app updates"
     }
   },
   "size": 112794895
